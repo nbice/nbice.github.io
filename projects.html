@@ -11,16 +11,52 @@
     <nav class="navbar">
         <ul>
             <li><a href="index.html">Resume</a></li>
-            <li><a href="about.html">About</a></li>
             <li><a href="projects.html" class="active">Projects</a></li>
             <!-- <li><a href="content.html">Content</a></li> -->
         </ul>
     </nav>
 
     <main class="section-inner">
-        <!-- <section class="section about">
-            <p>While I love engineering I also think its important to have other interests outside of the work I do all day. I do not take a lot of time to work on my own personal projects. I do have a few though that I have worked on that are showcased here.</p>
-        </section> -->
+        <section class="section project">
+            <h2>
+                Wlth
+                <div class="project-badges">
+                    <span class="badge badge-rails">Ruby on Rails</span>
+                    <span class="badge badge-hotwire">Hotwire</span>
+                    <span class="badge badge-personal">Personal</span>
+                </div>
+                <button class="section-toggle" aria-label="Toggle section">
+                    <svg class="toggle-icon x-icon" viewBox="0 0 24 24" width="16" height="16">
+                        <path fill="currentColor" d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+                    </svg>
+                    <svg class="toggle-icon plus-icon" viewBox="0 0 24 24" width="16" height="16">
+                        <path fill="currentColor" d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                    </svg>
+                </button>
+            </h2>
+            <div class="section-content">
+                <p>
+                    Wlth is a free budgeting and net worth tracker that I designed, built, and run at wlth.app. Users set
+                    monthly budgets by category, link bank accounts to import transactions automatically, set savings goals
+                    with target dates, and record monthly snapshots of their assets and liabilities. Accounts that can't be
+                    linked, like a house or a car, can be tracked manually so net worth stays complete.
+                </p>
+                <p>
+                    The app is a Rails monolith using Hotwire for the front end and PostgreSQL for storage. Authentication
+                    is handled by Rodauth with optional two-factor auth. Background jobs on Solid Queue sync transactions
+                    from the bank aggregator whenever a user logs in with stale data, or on demand. The whole thing is
+                    containerized with Docker and deployed with Kamal to Oracle Cloud free-tier ARM instances, so hosting costs nothing.
+                </p>
+                <p>
+                    The third-party bank aggregator the app relied on recently shut down, so account linking is currently
+                    unreliable while I sort out a replacement. Budgets, goals, and manual accounts still work. Linked
+                    accounts simply stop receiving new transactions until linking is restored.
+                </p>
+                <div class="project-links">
+                    <a href="https://wlth.app" target="_blank">Visit wlth.app</a>
+                </div>
+            </div>
+        </section>
 
         <section class="section project">
             <h2>
@@ -109,65 +145,6 @@
                     the amount of data that was loaded at any time to make page loads fast and only return the data necessary
                     for the current view. The load time on some views were reduced from 10 seconds to under 1 second.
                 </p>
-            </div>
-        </section>
-
-        <!-- <section class="section project">
-            <h2>
-                CLI Word Guessing Game
-                <div class="project-badges">
-                    <span class="badge badge-rails">Ruby</span>
-                </div>
-                <button class="section-toggle" aria-label="Toggle section">
-                    <svg class="toggle-icon x-icon" viewBox="0 0 24 24" width="16" height="16">
-                        <path fill="currentColor" d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
-                    </svg>
-                    <svg class="toggle-icon plus-icon" viewBox="0 0 24 24" width="16" height="16">
-                        <path fill="currentColor" d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
-                    </svg>
-                </button>
-            </h2>
-            <div class="section-content">
-                <p>A command-line implementation of a word guessing game built in Ruby. Modeled after the popular game Wordle, players attempt to guess a hidden word with feedback on correct letter placement. The game uses a list of 5 letter words from the scrabble dictionary.</p>
-                <div class="project-links">
-                    <a href="https://github.com/nbice/word-guessing-game" target="_blank">View on GitHub</a>
-                </div>
-            </div>
-        </section> -->
-
-        <section class="section project">
-            <h2>
-                This Website
-                <div class="project-badges">
-                    <span class="badge badge-html">HTML</span>
-                    <span class="badge badge-css">CSS</span>
-                    <span class="badge badge-ai">AI</span>
-                </div>
-                <button class="section-toggle" aria-label="Toggle section">
-                    <svg class="toggle-icon x-icon" viewBox="0 0 24 24" width="16" height="16">
-                        <path fill="currentColor" d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
-                    </svg>
-                    <svg class="toggle-icon plus-icon" viewBox="0 0 24 24" width="16" height="16">
-                        <path fill="currentColor" d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
-                    </svg>
-                </button>
-            </h2>
-            <div class="section-content">
-                <p>
-                    This may seem like a small project, however building a personal website is not a zero amount of work.
-                    I spent more time than I care to admit trying to find a good wordpress template and trying to modify it to suit my style.
-                    Ultimately I decided to host this site with GitHub Pages and use basic html and css to build it. I can 
-                    easily clone the repo and make edits from my local code editor and I can keep a record of how the site has evolved over time.
-                </p>
-                <p>
-                    While I am a full stack developer, HTML and CSS are not my strong suits. I did use cursor AI to help me 
-                    quickly setup the basic page structure and styles of the site. I then adjusted them as needed but I think 
-                    this is a great use case for AI today. Why spend more time than needed building a simple site when I 
-                    can use AI to help get setup so I can focus my time and energy on more important things?
-                </p>
-                <div class="project-links">
-                    <a href="https://github.com/nbice/nbice.github.io" target="_blank">View on GitHub</a>
-                </div>
             </div>
         </section>
     </main>
